@@ -1,2 +1,2 @@
-[Home](Home)
-[Getting](Getting)
+* [Home](Home)
+* [Getting](Getting)
