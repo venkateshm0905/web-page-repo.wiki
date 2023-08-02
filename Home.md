@@ -1,2 +1,2 @@
-#Welcome to the Brocadero wiki!
+# Welcome to the Brocadero wiki!# 
 The question is in a way meaningless, she knows, but one must ask. Love in such situations is rarely real. Sex is the engine, exalting and ruining people, sex and frustration. Love is what people believe is worth the path of devastation.
